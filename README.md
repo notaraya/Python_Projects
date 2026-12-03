@@ -7,14 +7,6 @@ systems work.
 Each project is its own folder with a small self-contained setup:
 `project-01/`, `project-02/`, and so on.
 
-## Ground rules
-
-1. Say which project number you're starting; you'll get a nudge on where to
-   begin — not the solution.
-2. When stuck, describe what you tried and what broke; you'll be pointed toward
-   the concept, not handed the fix.
-3. After each project, paste the code for a review of bugs, style, and better
-   approaches.
 
 ---
 
