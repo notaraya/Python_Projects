@@ -126,16 +126,7 @@ python3 -m pytest       # tests (from Tier 3 on)
 ruff check .            # lints
 ruff format .           # format
 ```
-
-## Starting a project
-
-```bash
-mkdir project-01 && cd project-01
-python3 -m venv .venv && source .venv/bin/activate
-```
-
-Keep each program small and focused, and add a short explaining the concept the project was meant
-to teach and anything that tripped you up.
+---
 
 ## Dependencies
 
