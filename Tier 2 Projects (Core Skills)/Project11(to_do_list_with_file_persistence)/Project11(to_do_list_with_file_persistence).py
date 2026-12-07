@@ -31,8 +31,11 @@ while True :
         while True :
             task_to_add = input("Enter The task you want to do : ")
             completed_or_not = input("Enter that is the task is complete or not , just write done or pending : ")
+            if not (completed_or_not):
+                complete_or_not.append("maybe done / maybe pending")
+            else:
+                complete_or_not.append(completed_or_not)
             tasks.append(task_to_add)
-            complete_or_not.append(completed_or_not)
             print("Your task list is :-")
             for task in range (len(tasks)):
                 print(task +1," ",tasks[task]," -> ",complete_or_not[task])
@@ -62,8 +65,11 @@ while True :
         while True:
             more_task_to_add = input("Enter tasks you want to add : ")
             complete_or_not_the_new = input("Enter that is the task is complete or not , just write done or pending :  ")
+            if not complete_or_not_the_new:
+                complete_or_not.append("maybe done / maybe pending")
+            else:
+                complete_or_not.append(complete_or_not_the_new)
             tasks.append(more_task_to_add)
-            complete_or_not.append(complete_or_not_the_new)
             print("Your task list is :-")
             for task in range (len(tasks)):
                 print(task +1," ",tasks[task]," -> ",complete_or_not[task])
